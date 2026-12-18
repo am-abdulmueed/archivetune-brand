@@ -41,7 +41,11 @@ function animated(x){
 $('g').onclick=e=>{const b=e.target.closest('button');if(!b)return;const x=D[b.closest('article').dataset.i],k=b.dataset.k;
  if(k==='svg')save(new Blob([live?animated(x):text(x)],{type:'image/svg+xml'}),live?x.f.replace('.svg','-animated.svg'):x.f);
  if(k==='png'){const im=new Image;im.onload=()=>{const c=document.createElement('canvas');c.width=c.height=512;c.getContext('2d').drawImage(im,0,0,512,512);c.toBlob(p=>save(p,x.f.replace('.svg','-512.png')))};im.src=src(x)}
+<<<<<<< HEAD
  if(k==='copy'){const code=`<img src="https://raw.githubusercontent.com/rukamori/ArchiveTuneIconPack/main/svg/${x.f}" alt="${esc(x.n)}" width="128">`;
+=======
+ if(k==='copy'){const code=`<img src="https://raw.githubusercontent.com/am-abdulmueed/archivetune-brand/main/v1/icons/${x.f.replace(/_\d+\.svg$/,'')}.svg" alt="${esc(x.n)}" width="128">`;
+>>>>>>> 3df6480 (Fix Copy code snippet to use own repo icon URLs)
   navigator.clipboard.writeText(code).then(()=>b.textContent='Copied',()=>b.textContent='Copy failed')}};
 function mode(v){live=v;$('g').classList.toggle('live',v);$('l').setAttribute('aria-pressed',v);$('s').setAttribute('aria-pressed',!v);$('m').disabled=!v}
 $('l').onclick=()=>mode(true);$('s').onclick=()=>mode(false);

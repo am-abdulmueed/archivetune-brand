@@ -7,17 +7,30 @@
 **Official brand assets for ArchiveTune — logos, icons, badges, and banners.**
 
 <p>
+<<<<<<< HEAD
   <a href="https://github.com/ArchiveTune/brand"><img alt="Icons: 29" src="v1/badges/split/icons-light.svg" height="32"></a>
   <a href="https://github.com/ArchiveTune/brand"><img alt="Authors: 10" src="v1/badges/split/authors-light.svg" height="32"></a>
   <a href="https://github.com/ArchiveTune/brand"><img alt="License: CC BY-SA 4.0" src="v1/badges/split/license-light.svg" height="32"></a>
   <a href="https://github.com/ArchiveTune/brand"><img alt="Format: SVG" src="v1/badges/split/format-light.svg" height="32"></a>
+=======
+  <a href="https://github.com/am-abdulmueed/archivetune-brand"><img alt="Icons: 29" src="v1/badges/split/icons-light.svg" height="32"></a>
+  <a href="https://github.com/am-abdulmueed/archivetune-brand"><img alt="Authors: 10" src="v1/badges/split/authors-light.svg" height="32"></a>
+  <a href="https://github.com/am-abdulmueed/archivetune-brand"><img alt="License: CC BY-SA 4.0" src="v1/badges/split/license-light.svg" height="32"></a>
+  <a href="https://github.com/am-abdulmueed/archivetune-brand"><img alt="Format: SVG" src="v1/badges/split/format-light.svg" height="32"></a>
+>>>>>>> 3df6480 (Fix Copy code snippet to use own repo icon URLs)
 </p>
 
 <p>
   <a href="https://github.com/koiverse"><img alt="Get ArchiveTune" src="v1/badges/pill/get-app-light.svg" height="32"></a>
+<<<<<<< HEAD
   <a href="https://github.com/ArchiveTune/brand"><img alt="Get the icon pack" src="v1/badges/pill/get-icons-light.svg" height="32"></a>
   <a href="https://github.com/ArchiveTune/brand"><img alt="Submit your icon" src="v1/badges/pill/submit-icon-light.svg" height="32"></a>
   <a href="https://github.com/ArchiveTune/brand"><img alt="View source" src="v1/badges/pill/view-source-light.svg" height="32"></a>
+=======
+  <a href="https://github.com/am-abdulmueed/archivetune-brand"><img alt="Get the icon pack" src="v1/badges/pill/get-icons-light.svg" height="32"></a>
+  <a href="https://github.com/am-abdulmueed/archivetune-brand"><img alt="Submit your icon" src="v1/badges/pill/submit-icon-light.svg" height="32"></a>
+  <a href="https://github.com/am-abdulmueed/archivetune-brand"><img alt="View source" src="v1/badges/pill/view-source-light.svg" height="32"></a>
+>>>>>>> 3df6480 (Fix Copy code snippet to use own repo icon URLs)
 </p>
 
 </div>
@@ -72,20 +85,33 @@ locally, or view it on the published site.
 Use the raw asset URLs so the badges render anywhere on GitHub.
 
 ```markdown
+<<<<<<< HEAD
 <a href="https://github.com/koiverse"><img alt="Get ArchiveTune" src="https://raw.githubusercontent.com/ArchiveTune/brand/main/v1/badges/pill/get-app-light.svg" height="32"></a>
 <a href="https://github.com/ArchiveTune/brand"><img alt="Get the icon pack" src="https://raw.githubusercontent.com/ArchiveTune/brand/main/v1/badges/pill/get-icons-light.svg" height="32"></a>
+=======
+<a href="https://github.com/koiverse"><img alt="Get ArchiveTune" src="https://raw.githubusercontent.com/am-abdulmueed/archivetune-brand/main/v1/badges/pill/get-app-light.svg" height="32"></a>
+<a href="https://github.com/am-abdulmueed/archivetune-brand"><img alt="Get the icon pack" src="https://raw.githubusercontent.com/am-abdulmueed/archivetune-brand/main/v1/badges/pill/get-icons-light.svg" height="32"></a>
+>>>>>>> 3df6480 (Fix Copy code snippet to use own repo icon URLs)
 ```
 
 ### Icons
 
 ```markdown
+<<<<<<< HEAD
 <img src="https://raw.githubusercontent.com/ArchiveTune/brand/main/v1/icons/aurora_am_abdulmueed.svg" alt="Aurora by am-abdulmueed" width="128">
+=======
+<img src="https://raw.githubusercontent.com/am-abdulmueed/archivetune-brand/main/v1/icons/aurora_am_abdulmueed.svg" alt="Aurora by am-abdulmueed" width="128">
+>>>>>>> 3df6480 (Fix Copy code snippet to use own repo icon URLs)
 ```
 
 ### Banners
 
 ```markdown
+<<<<<<< HEAD
 <img src="https://raw.githubusercontent.com/ArchiveTune/brand/main/v1/banners/archivetune-social-dark.svg" width="100%">
+=======
+<img src="https://raw.githubusercontent.com/am-abdulmueed/archivetune-brand/main/v1/banners/archivetune-social-dark.svg" width="100%">
+>>>>>>> 3df6480 (Fix Copy code snippet to use own repo icon URLs)
 ```
 
 Swap `-light` for `-dark` to change themes, and append `-animated` before the file
